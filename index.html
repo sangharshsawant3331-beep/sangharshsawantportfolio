@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sangharsh Sawant · AI/ML student and international athlete</title>
+<meta name="description" content="Sangharsh Sawant, BTech CSE (AI/ML) student at Newton School of Technology. Portfolio, certifications, projects and sports achievements.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Manrope:wght@400;500;700&display=swap">
+<style>
+:root{--bg:#f2f7fa;--surface:#fff;--ink:#0b1f3a;--mute:#51647c;--line:#d3dfe8;--cyan:#0096b4;--orange:#e8531c;--onink:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#08162b;--surface:#0f2340;--ink:#eaf4ff;--mute:#9bb2cc;--line:#1f3a5e;--cyan:#33d1ee;--orange:#ff7c43;--onink:#08162b}}
+:root[data-theme="dark"]{--bg:#08162b;--surface:#0f2340;--ink:#eaf4ff;--mute:#9bb2cc;--line:#1f3a5e;--cyan:#33d1ee;--orange:#ff7c43;--onink:#08162b}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 Manrope,system-ui,sans-serif}
+h1,h2,h3{font-family:Unbounded,system-ui,sans-serif;margin:0;line-height:1.1;letter-spacing:-.02em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0;font-weight:700}
+nav .links a{margin-left:22px;text-decoration:none;color:var(--mute);font-weight:500}
+nav .links a:hover{color:var(--ink)}
+nav b{font-family:Unbounded,sans-serif;font-size:16px}
+.hero{position:relative;padding:48px 0 64px;display:grid;grid-template-columns:1.5fr 1fr;gap:44px;align-items:center}
+.hero::before{content:"";position:absolute;inset:0 -24px;z-index:-1;background:repeating-linear-gradient(115deg,transparent 0 46px,color-mix(in srgb,var(--cyan) 14%,transparent) 46px 49px);mask-image:linear-gradient(90deg,transparent,#000 70%)}
+.badge{display:inline-flex;gap:8px;align-items:center;border:1.5px solid var(--ink);border-radius:999px;padding:6px 16px;font-weight:700;font-size:15px;background:var(--surface)}
+.badge i{width:9px;height:9px;border-radius:50%;background:#1fb26b}
+h1{font-size:clamp(38px,7vw,84px);font-weight:800;margin:22px 0 18px}
+h1 span{display:block;color:var(--cyan)}
+.lead{font-size:20px;color:var(--mute);max-width:48ch;margin:0 0 28px}
+.btn{display:inline-block;padding:13px 24px;border-radius:10px;font-weight:700;text-decoration:none;border:2px solid var(--ink);margin:0 10px 10px 0}
+.btn.main{background:var(--ink);color:var(--onink)}
+.card{background:var(--surface);border:2px solid var(--ink);border-radius:14px;padding:6px 22px;box-shadow:8px 8px 0 var(--orange)}
+.card dl{margin:0}
+.card div{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-top:1px solid var(--line)}
+.card div:first-child{border-top:0}
+.card dt{color:var(--mute);font-size:15px}
+.card dd{margin:0;font-weight:700;text-align:right}
+section{padding:68px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(26px,3.6vw,40px);margin-bottom:12px}
+.sub{color:var(--mute);margin:0 0 34px;max-width:60ch}
+.arenas{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.arena{border-radius:16px;padding:32px;border:2px solid var(--ink);background:var(--surface)}
+.arena.lab{border-top:10px solid var(--cyan)}
+.arena.field{border-top:10px solid var(--orange)}
+.arena h3{font-size:24px;margin-bottom:6px}
+.arena .tag{color:var(--mute);margin:0 0 18px}
+.arena ul{margin:0;padding:0;list-style:none}
+.arena li{padding:11px 0;border-top:1px solid var(--line)}
+.arena li b{display:block}
+.arena li span{color:var(--mute);font-size:15px}
+.projects{display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
+.p{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:24px;grid-column:span 2}
+.p.w{grid-column:span 3;border:2px solid var(--ink)}
+.p h3{font-size:18px;margin-bottom:8px}
+.p p{margin:0;color:var(--mute);font-size:16px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span{padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--surface);font-weight:500}
+.chips.k span:nth-child(3n+1){border-color:var(--cyan)}
+.chips.k span:nth-child(3n+2){border-color:var(--orange)}
+.tl{list-style:none;margin:0;padding:0 0 0 28px;border-left:3px solid var(--cyan)}
+.tl li{position:relative;padding-bottom:26px}
+.tl li::before{content:"";position:absolute;left:-37px;top:7px;width:15px;height:15px;border-radius:50%;background:var(--bg);border:3px solid var(--orange)}
+.tl h3{font-size:18px}
+.tl span{color:var(--mute);font-size:15px}
+form{display:grid;gap:14px;max-width:640px}
+label{font-weight:700;font-size:15px;display:grid;gap:6px}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--surface);border:2px solid var(--line);border-radius:10px;padding:12px 14px}
+input:focus,select:focus,textarea:focus{border-color:var(--cyan)}
+button{font:700 17px Manrope,sans-serif;background:var(--orange);color:#fff;border:0;border-radius:10px;padding:14px 24px;cursor:pointer;justify-self:start}
+.mail{font:800 clamp(22px,4.6vw,48px)/1.15 Unbounded,sans-serif;text-decoration:underline;text-decoration-color:var(--orange);text-decoration-thickness:4px;text-underline-offset:8px;overflow-wrap:anywhere}
+footer{padding:26px 0 40px;border-top:1px solid var(--line);color:var(--mute);font-size:15px}
+@media (max-width:780px){.hero{grid-template-columns:1fr;padding-top:28px}.arenas{grid-template-columns:1fr}.projects{grid-template-columns:1fr}.p,.p.w{grid-column:auto}nav .links a{margin-left:14px}}
+@media (prefers-reduced-motion:no-preference){.card{animation:in .7s ease-out both}@keyframes in{from{transform:translateY(14px);opacity:0}}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><b>S. Sawant</b><div class="links"><a href="#about">About</a><a href="#projects">Projects</a><a href="#ask">Ask me</a><a href="#contact">Contact</a></div></nav>
+
+<header class="hero" id="about">
+<div>
+<span class="badge"><i></i>Currently studying at Newton School of Technology</span>
+<h1>Sangharsh Sawant<span>AI/ML student. International athlete.</span></h1>
+<p class="lead">I'm pursuing BTech in Computer Science Engineering with a specialization in AI &amp; ML. I bring the discipline of a skater who has represented India to everything I build and learn.</p>
+<a class="btn main" href="#projects">See my projects</a><a class="btn" href="#contact">Get in touch</a>
+</div>
+<aside class="card" aria-label="Quick facts">
+<dl>
+<div><dt>Course</dt><dd>BTech, CSE</dd></div>
+<div><dt>Specialization</dt><dd>AI &amp; ML</dd></div>
+<div><dt>College</dt><dd>Newton School of Technology</dd></div>
+<div><dt>Location</dt><dd>Valsad, India</dd></div>
+<div><dt>Focus</dt><dd>Generative AI, Python</dd></div>
+<div><dt>Status</dt><dd>Active learner</dd></div>
+</dl>
+</aside>
+</header>
+
+<section>
+<h2>Two arenas, one mindset</h2>
+<p class="sub">Training for a championship and learning machine learning ask for the same things: daily practice, honest feedback and the nerve to compete.</p>
+<div class="arenas">
+<div class="arena lab">
+<h3>The lab</h3><p class="tag">Learning and building</p>
+<ul>
+<li><b>Harvard CS50S: Programming with Scratch</b><span>Loops, variables, events and foundational CS thinking</span></li>
+<li><b>Google AI Essentials</b><span>Credly verified</span></li>
+<li><b>Kaggle 5-Day Generative AI Intensive</b><span>Text generation and AI experiments</span></li>
+<li><b>Scaler Young Innovator Internship</b><span>Awarded a Certificate of Excellence by the Scaler co-founders for top performance</span></li>
+<li><b>Google Skills League</b><span>Ranked participant</span></li>
+</ul>
+</div>
+<div class="arena field">
+<h3>The arena</h3><p class="tag">Competing and leading</p>
+<ul>
+<li><b>International skating championship, Indonesia</b><span>Represented India at an international level</span></li>
+<li><b>District-level kabaddi player</b><span>Competed in district tournaments with teamwork and strategy</span></li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<p class="sub">Hands-on work from hackathons, courses and my own experiments.</p>
+<div class="projects">
+<article class="p w"><h3>Smart India Hackathon</h3><p>Selected at the inter-college level and contributed to building the team's project.</p></article>
+<article class="p w"><h3>Quantum Learning Website</h3><p>Contributed to the frontend of an interactive platform that teaches quantum computing.</p></article>
+<article class="p"><h3>CS50S programming projects</h3><p>Interactive programs and games in Scratch using loops, variables, events and algorithms.</p></article>
+<article class="p"><h3>AI learning portfolio</h3><p>Tasks and outputs from Google AI Essentials and other AI tools.</p></article>
+<article class="p"><h3>GenAI mini tasks</h3><p>Creative text-generation and AI experiments from the Kaggle intensive.</p></article>
+</div>
+</section>
+
+<section>
+<h2>Skills</h2>
+<p class="sub">Technical skills first, then the habits that come from sport.</p>
+<div class="chips k"><span>Artificial Intelligence</span><span>Generative AI</span><span>Prompt Engineering</span><span>Python</span><span>Machine Learning</span><span>Data Analysis</span><span>Algorithmic Thinking</span><span>Scratch</span></div>
+<div class="chips k" style="margin-top:14px"><span>Problem Solving</span><span>Teamwork</span><span>Leadership</span><span>Creativity</span><span>Adaptability</span><span>Communication</span><span>Research</span><span>Time Management</span><span>Discipline</span></div>
+</section>
+
+<section>
+<h2>Education</h2>
+<ol class="tl" style="margin-top:30px">
+<li><h3>BTech in CSE, specialization in AI &amp; ML</h3><span>Newton School of Technology · Currently enrolled</span></li>
+<li><h3>Class 12, PCM (2025)</h3><span>BR International School</span></li>
+<li><h3>Class 11 to 12, JEE coaching</h3><span>Allen Career Institute</span></li>
+<li><h3>Class 11</h3><span>BR International School</span></li>
+<li><h3>Class 1 to 10</h3><span>Saraswati International School</span></li>
+</ol>
+</section>
+
+<section id="ask">
+<h2>Ask me anything</h2>
+<p class="sub">Curious about my projects, my sports or my plans? Send a question and it lands in my inbox.</p>
+<form id="f">
+<label>Your name<input id="n" required autocomplete="name"></label>
+<label>Topic<select id="c"><option>Tech and coding</option><option>Projects</option><option>Sports</option><option>Opportunities</option><option>Something else</option></select></label>
+<label>Your question<textarea id="q" rows="4" required></textarea></label>
+<button type="submit">Send question</button>
+</form>
+</section>
+
+<section id="contact">
+<h2>Let's connect</h2>
+<p class="sub">Open to internships, hackathon teams and AI projects.</p>
+<a class="mail" href="mailto:sangharshsawant3331@gmail.com">sangharshsawant3331@gmail.com</a>
+<p style="color:var(--mute);margin-top:22px">Based in Valsad, India</p>
+</section>
+</div>
+<footer><div class="wrap">Sangharsh Sawant · BTech CSE (AI &amp; ML), Newton School of Technology</div></footer>
+<script>
+document.getElementById("f").addEventListener("submit",function(e){e.preventDefault();
+var n=document.getElementById("n").value,c=document.getElementById("c").value,q=document.getElementById("q").value;
+location.href="mailto:sangharshsawant3331@gmail.com?subject="+encodeURIComponent("Portfolio question: "+c)+"&body="+encodeURIComponent(q+"\n\n– "+n);});
+</script>
+</body>
+</html>
